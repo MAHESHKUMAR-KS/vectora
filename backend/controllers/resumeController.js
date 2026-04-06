@@ -206,7 +206,7 @@ export const parseResume = async (req, res) => {
       message: error.message || "Failed to parse resume",
     });
   } finally {
-    fs.unlink(filePath, () => {});
+    fs.unlink(filePath, () => { });
   }
 };
 
