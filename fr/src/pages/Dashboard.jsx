@@ -3,6 +3,8 @@ import { useLocation, useNavigate } from "react-router-dom";
 import AddEmbeddingsCard from "../components/AddEmbeddingsCard";
 import ParticlesBackground from "../components/ParticlesBackground";
 import GoogleTranslate from "../components/GoogleTranslate";
+import GooeyNav from "../components/GooeyNav";
+import { API_BASE_URL } from "../data/api";
 
 const Dashboard = () => {
   const navigate = useNavigate();
